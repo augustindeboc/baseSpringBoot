@@ -1,0 +1,11 @@
+Pour ce projet :
+- Code anglais
+- Annotations
+- Readme avec noms, prenoms
+- Entity => jointure
+- Indentations
+- commits propres :
+    - fix (correction de bug):
+    - feat (nouvelle fonctionnalité):
+    - test :
+    - doc (documentation):
