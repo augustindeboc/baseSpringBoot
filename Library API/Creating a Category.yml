@@ -1,0 +1,23 @@
+info:
+  name: Creating a Category
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8086/categories
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Fantasy",
+        "description": "Livres de fantasy"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

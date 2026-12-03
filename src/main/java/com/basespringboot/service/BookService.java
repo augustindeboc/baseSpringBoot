@@ -9,4 +9,7 @@ public interface BookService {
     List<Book> findAll();
     List<Book> findByAuthor(String author);
     List<Book> findByCategory(String name);
+    Book update(Long id, BookDto bookDto);
+
+    void delete(Long id);
 }

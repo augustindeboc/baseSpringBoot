@@ -1,0 +1,25 @@
+info:
+  name: Update Book
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: http://localhost:8086/books/1
+  body:
+    type: json
+    data: |-
+      {
+        "title": "Le Hobbit - Nouvelle édition",
+        "author": "J.R.R. Tolkien",
+        "isbn": "9782266286268",
+        "publicationYear": 1937
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
