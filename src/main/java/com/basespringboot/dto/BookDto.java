@@ -1,6 +1,7 @@
 package com.basespringboot.dto;
 
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 
@@ -18,4 +19,7 @@ public class BookDto {
     private String isbn;
 
     private int publicationYear;
+
+    @NotNull
+    private Long categoryId;
 }
